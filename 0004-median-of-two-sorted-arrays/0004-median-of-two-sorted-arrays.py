@@ -1,30 +1,31 @@
+
 class Solution:
-    def findMedianSortedArrays(self, nums1: list[int], nums2: list[int]) -> float:
+    def findMedianSortedArrays(self, nums1, nums2):
         if len(nums1) > len(nums2):
             nums1, nums2 = nums2, nums1
 
         m, n = len(nums1), len(nums2)
-        total = m + n
-        half = (total + 1) // 2
+        left, right = 0, m
+        half = (m + n + 1) // 2
 
-        low, high = 0, m
+        while left <= right:
+            i = (left + right) // 2
+            j = half - i
 
-        while low <= high:
-            cut1 = (low + high) // 2
-            cut2 = half - cut1
+            l1 = nums1[i - 1] if i > 0 else float('-inf')
+            r1 = nums1[i] if i < m else float('inf')
 
-            left1 = nums1[cut1 - 1] if cut1 > 0 else float('-inf')
-            right1 = nums1[cut1] if cut1 < m else float('inf')
+            l2 = nums2[j - 1] if j > 0 else float('-inf')
+            r2 = nums2[j] if j < n else float('inf')
 
-            left2 = nums2[cut2 - 1] if cut2 > 0 else float('-inf')
-            right2 = nums2[cut2] if cut2 < n else float('inf')
+            if l1 <= r2 and l2 <= r1:
+                if (m + n) % 2:
+                    return float(max(l1, l2))
 
-            if left1 <= right2 and left2 <= right1:
-                if total % 2 == 1:
-                    return float(max(left1, left2))
-                return (max(left1, left2) + min(right1, right2)) / 2.0
+                return (max(l1, l2) + min(r1, r2)) / 2
 
-            elif left1 > right2:
-                high = cut1 - 1
+            elif l1 > r2:
+                right = i - 1
+
             else:
-                low = cut1 + 1
+                left = i + 1
