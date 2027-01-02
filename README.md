@@ -30,6 +30,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Sidharthsharma30/DAA-Assignment/tree/master/0005-longest-palindromic-substring) |
 | [0088-merge-sorted-array](https://github.com/Sidharthsharma30/DAA-Assignment/tree/master/0088-merge-sorted-array) |
 ## Sorting
 |  |
@@ -72,6 +73,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Sidharthsharma30/DAA-Assignment/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Sidharthsharma30/DAA-Assignment/tree/master/0053-maximum-subarray) |
 ## Linked List
 |  |
@@ -93,8 +95,13 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sidharthsharma30/DAA-Assignment/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/Sidharthsharma30/DAA-Assignment/tree/master/0005-longest-palindromic-substring) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sidharthsharma30/DAA-Assignment/tree/master/0003-longest-substring-without-repeating-characters) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Sidharthsharma30/DAA-Assignment/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
